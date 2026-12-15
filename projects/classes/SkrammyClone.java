@@ -56,7 +56,7 @@ public class SkrammyClone {
    @Override
    public String toString() {
       return "{" +
-         " skrammy's shit is '" + getShirtColor() + "'" +
+         " skrammy's shirt is '" + getShirtColor() + "'" +
          ", did he have coffee?'" + isHadCoffee() + "'" +
          ", he's got $" + getBankBalance() + " in the bank" +
          ", and he is '" + getMood() + "' today." +
